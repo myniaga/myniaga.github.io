@@ -5,33 +5,20 @@ permalink: "/about/"
 image: assets/images/about-us.jpg
 ---
 
-Bienvenue sur **Horaires Bus** — votre portail en ligne dédié aux itinéraires et horaires des bus en France.
+Welcome to **Myniaga** – your digital window into Malaysia.  
 
-## Notre Mission
+We are here to tell you all that you need to know about this beautiful country, whether it is the spectacular tourist destinations and local hidden attractions or the basic guide to travelers and the necessary laws that will guide you through your trip with ease. You are about to travel to Malaysia the first time, you are a seasoned traveller, or you just want to know more about the culture and lifestyle of the Malaysian people, Myniaga is here to show you the way.  
 
-Chez **Horaires Bus**, notre objectif est clair : offrir une plateforme accessible, rapide et conviviale pour consulter les horaires des bus dans toutes les régions de France. Nous sommes convaincus que l'accès à l'information sur les transports publics est essentiel pour une mobilité fluide et inclusive.
+At Myniaga, We think that traveling is not only a process of moving between one location and another, but rather a process of getting the soul of a nation. This is why we deliver curated content, local tips, and local stories to make you explore Malaysia like locals.  
 
-## Ce que Nous Proposons
+## What You’ll Find on Our Site  
 
-- Horaires à jour pour les lignes de bus régionales et urbaines
-- Itinéraires détaillés avec correspondances possibles
-- Informations sur les arrêts les plus proches
-- Mise à jour continue des données pour garantir leur fiabilité
+- **Tourist Attractions** – Discover must-visit landmarks, natural wonders, and cultural hotspots.  
+- **Local Sites** – Explore hidden gems and unique experiences off the beaten path.  
+- **Traveler Guides** – Practical tips on transportation, accommodation, food, and more.  
+- **Essential Laws & Customs** – Stay informed and respectful while enjoying your trip.  
+- **And More** – From festivals to food, we cover everything that makes Malaysia special.  
 
-## Nos Engagements
+We are always developing, educating, and searching- just like you. We want to be your reliable friend whenever you require inspiration, information or knowledge regarding Malaysia.  
 
-- Interface simple et adaptée à tous les appareils
-- Accès libre et sans inscription
-- Mise en valeur des lignes locales parfois négligées par d'autres services
-- Une plateforme pensée entièrement pour les usagers francophones
-
-## Nous Contacter
-
-Vous avez une suggestion, une erreur à signaler ou une idée à partager ? N'hésitez pas à nous écrire.
-
-Email : `contact@horairesbus.github.io`  
-Site web : [horairesbus.github.io](https://horairesbus.github.io)
-
----
-
-Merci de votre confiance. L'équipe **Horaires Bus**
+Thank you for visiting **Myniaga**. Let’s explore Malaysia together!  
